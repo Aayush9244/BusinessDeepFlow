@@ -1,0 +1,4 @@
+project_id = "dealflow-ai"
+
+[functions.extract-requirement]
+verify_jwt = true
